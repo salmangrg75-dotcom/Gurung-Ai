@@ -1,0 +1,6 @@
+{
+  "name": "GURUNG AI",
+  "description": "Create. Enhance. Preserve. Production studio for AI Photo-to-Video animation and AI Video Upscaling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
